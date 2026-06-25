@@ -1,0 +1,6 @@
+{
+  "name": "Study Gen AI",
+  "description": "An interactive learning companion that generates structured chapters and quizzes, unlocking higher levels of depth upon passing quizzes, complete with original resource links, explanations, and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
